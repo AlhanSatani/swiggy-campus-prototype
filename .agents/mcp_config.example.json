@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "campus-fixtures": {
+      "command": "node",
+      "args": [
+        "server/mcp.mjs"
+      ]
+    },
+    "made-good-designs": {
+      "serverUrl": "https://madegooddesigns.com/inspiration/mcp"
+    }
+  }
+}

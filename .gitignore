@@ -1,0 +1,26 @@
+# Dependencies & builds
+node_modules/
+dist/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Deployment & local tooling caches
+.vercel/
+.setup/
+.playwright-cli/
+playwright-report/
+test-results/
+*.log
+
+# OS files
+.DS_Store
+
+# Private competition reference screenshots & review captures
+/design-references/incoming/*
+!/design-references/incoming/README.md
+/design-references/screenshot-review/*
+!/design-references/screenshot-review/README.md

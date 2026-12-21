@@ -1,0 +1,35 @@
+# Campus fixture tools run via stdio and have no provider credentials.
+[mcp_servers.campus-fixtures]
+command = "node"
+args = ["server/mcp.mjs"]
+
+[mcp_servers.made-good-designs]
+url = "https://madegooddesigns.com/inspiration/mcp"
+
+[mcp_servers.storybook]
+url = "http://127.0.0.1:6007/mcp"
+enabled = false
+
+[mcp_servers."21st"]
+url = "https://mcp.21st.dev/mcp"
+enabled = false
+
+[agents.campus-frontend-integration-engineer]
+description = "Implement approved frontend and fixture slices."
+config_file = ".codex/agents/campus-frontend-integration-engineer.toml"
+
+[agents.campus-independent-ui-reviewer]
+description = "Critique rendered evidence independently of its author."
+config_file = ".codex/agents/campus-independent-ui-reviewer.toml"
+
+[agents.campus-interaction-motion-designer]
+description = "Specify interaction transitions and feedback."
+config_file = ".codex/agents/campus-interaction-motion-designer.toml"
+
+[agents.campus-mobile-visual-director]
+description = "Define and review the mobile visual system."
+config_file = ".codex/agents/campus-mobile-visual-director.toml"
+
+[agents.campus-product-design-lead]
+description = "Own the campus journey and scope review."
+config_file = ".codex/agents/campus-product-design-lead.toml"

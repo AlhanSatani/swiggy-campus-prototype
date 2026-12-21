@@ -1,0 +1,14 @@
+design-references
+.setup
+.agents
+.codex
+.playwright-cli
+tests
+test-results
+scripts
+*.md
+setup-inventory.json
+playwright.config.ts
+node_modules
+.env*
+.vercel
